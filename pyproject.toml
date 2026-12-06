@@ -1,0 +1,10 @@
+[project]
+name = "b2spec-ai"
+version = "0.1.0"
+description = "B2Spec AI - Bid-to-Spec Integrity Agent. Every Bid. Every Spec. Verified."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
